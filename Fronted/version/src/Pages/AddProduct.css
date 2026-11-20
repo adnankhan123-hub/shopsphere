@@ -1,0 +1,146 @@
+
+.add-product-container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.add-product-card {
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+}
+
+.add-back-button {
+    margin-bottom: 20px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-product-card h1 {
+    margin-bottom: 8px;
+    color: #1e293b;
+    font-size: 30px;
+}
+
+.add-subtitle {
+    margin-bottom: 28px;
+    color: #64748b;
+}
+
+.add-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.add-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.add-form-group label {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.add-form-group input,
+.add-form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font: inherit;
+    color: #1e293b;
+    background: #ffffff;
+}
+
+.add-form-group input:focus,
+.add-form-group textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.add-form-group textarea {
+    resize: vertical;
+}
+
+.add-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.add-cancel-button,
+.add-submit-button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-cancel-button {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.add-submit-button {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.add-submit-button:hover {
+    background: #1d4ed8;
+}
+
+.add-cancel-button:disabled,
+.add-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.add-error {
+    margin-bottom: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    .add-product-container {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    .add-product-card {
+        padding: 20px;
+    }
+
+    .add-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .add-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .add-cancel-button,
+    .add-submit-button {
+        width: 100%;
+    }
+}
